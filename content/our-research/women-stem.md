@@ -6,7 +6,7 @@ type: "spotlight"
 thumbnail: "thumbnail-stem.jpg"
 alt: "Women in science."
 description: "To celebrate Women in Science, Technology, Mathematics and Engineering (STEM) Day, UKHSA is highlighting key impactful pieces of research led by our women scientists and engineers."
-excerpt: "Research into radiation, chemical threats and other environmental hazards is key to support UKHSA&#39;s remit."
+excerpt: "Research into radiation, chemical threats and other environmental hazards is key to support UKHSA's remit."
 buttonText: "Learn more on Women in Science at UKHSA"
 ---
 
