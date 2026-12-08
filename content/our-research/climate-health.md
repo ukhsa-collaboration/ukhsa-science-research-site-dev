@@ -3,7 +3,7 @@ title: "The Impact of Climate Change on Mental Health"
 date: 2026-03-23T08:00:00Z
 draft: false
 type: "spotlight"
-thumbnail:"thumbnail-climate.jpg"
+thumbnail: "thumbnail-climate.jpg"
 alt: "The impact of climate change on mental health"
 description: "The impact of climate change on mental health"
 excerpt: "Climate change is altering weather patterns in the UK and affecting the physical and mental health of the UK population, evidence suggests notable impacts."
